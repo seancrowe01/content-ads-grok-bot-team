@@ -1,16 +1,15 @@
 # 03 Video Editor
 
-Stage: Possible.
-
 ## One job
 
-Cut your raw footage into short vertical videos with captions and a text hook, ready for your approval.
+Take your raw footage, cut every dead pause and build the reel, with captions and a text hook, ready for your approval.
 
 ## Inputs
 
 - Your raw footage and screen recordings.
 - The approved script from Content Studio.
 - Re-edit briefs from Content Intel for posts that flopped.
+- Motion styles from other winning creators, used as reference so the reel pops.
 
 ## Outputs
 

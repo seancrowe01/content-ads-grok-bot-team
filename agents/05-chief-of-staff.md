@@ -1,7 +1,5 @@
 # 05 Chief of Staff
 
-Stage: Probable.
-
 ## One job
 
 Keep your content and ads AI agents pointed at this week's priorities by routing each job to the right AI agent and chasing anything stuck.

@@ -1,39 +1,34 @@
-# Architecture: Possible -> Plausible -> Probable
+# Architecture: the Content + Ads AI Agent Team
 
-This map shows how five AI agents move a service business from "more views are possible" to "more revenue is probable".
+This shows how five AI agents take what's in your head and put it in front of your ideal customer, with every draft checked and nothing posted or spent without your yes.
 
-## Possible: content that can earn more views
+## Content: what's working, written in your voice, cut into reels
 
 **AI agents:** Content Intel, Content Studio, Video Editor.
 
-- **Content Intel** finds what is working: outlier posts from other creators, and your own posts measured against your own median. Every claim carries the real number and a source link.
-- **Content Studio** turns those findings into a weekly plan, scripts in your voice and captions.
-- **Video Editor** cuts your raw footage into short vertical videos with captions and a text hook.
+- **Content Intel** tracks what's already working and pulls the winners with real numbers. It can also research proven content in your niche so you can take inspiration. Every claim carries the real number and a source link.
+- **Content Studio** uses your own transcripts, sales calls and WhatsApp voice notes to script the videos in your own voice, saying the stuff you would actually say instead of made-up AI slop. It also writes the weekly plan and the captions.
+- **Video Editor** takes your raw footage, cuts every dead pause and builds the reel. It pulls motion styles from other winning creators and makes it pop.
 
-At this stage more views are possible, and more revenue is still a guess, because nothing yet connects the content to paid reach or to a check on quality.
-
-## Plausible: winning content becomes ad drafts
+## Ads: competitors, and what's working and what isn't
 
 **AI agent:** Ads.
 
-- Ads takes your best organic posts, the ones Content Intel marked as winners.
-- It turns them into ad angles, hooks, scripts and image briefs in your voice.
+- Ads researches competitors and keeps a close eye on what's working and what isn't.
+- It studies competitor ads in the Meta Ad Library, the organic winners Content Intel marked, and the sales objections you hear, then turns them into ad angles, hooks, scripts and image briefs in your voice.
+- It can walk you through screen by screen what button to press.
 - It builds the Meta campaigns and saves them **paused**. It reads the status back and confirms PAUSED.
 - Ads never launches, unpauses or spends.
 
-Now the content that already works has a direct path into ads, so more revenue becomes plausible.
-
-## Probable: routing, checks and your approval
+## Routing, checks and your approval
 
 **AI agent:** Chief of Staff, working with the quality gate.
 
-- Chief of Staff sends each job to the one AI agent that owns it, with the goal, the file or link, and what done looks like.
-- Before you see a script, hook, caption, ad or post, it is checked for AI writing tells with [quality-gate/slop-check.py](quality-gate/slop-check.py). It must end in `PASS`.
-- A separate AI grades the draft against [quality-gate/rubric.md](quality-gate/rubric.md). It needs 9/10 or more and no hard fails.
+- Chief of Staff routes each job to the right AI agent, with the goal, the file or link, and what done looks like.
+- An independent AI checks every script for slop with [quality-gate/slop-check.py](quality-gate/slop-check.py). It must end in `PASS`.
+- A separate AI grades the draft out of 10 against [quality-gate/rubric.md](quality-gate/rubric.md). If it doesn't hit 9 out of 10, or it has a hard fail, it doesn't reach you.
 - If routine work cannot reach 9/10 after 2 rewrites, it is logged with its best score and the reason, and it appears in one daily stuck roundup from Chief of Staff.
-- Anything posted, sent or spent waits for your yes in your own words. An approval covers only the item you named.
-
-With content and ads checked like that every week, more revenue becomes probable.
+- Nothing posts or spends without your yes in your own words. An approval covers only the item you named.
 
 ## Flow
 

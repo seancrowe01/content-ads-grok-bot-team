@@ -1,7 +1,5 @@
 # 02 Content Studio
 
-Stage: Possible.
-
 ## One job
 
 Take your short-form content from a weekly plan to a caption waiting for your yes.
@@ -9,13 +7,13 @@ Take your short-form content from a weekly plan to a caption waiting for your ye
 ## Inputs
 
 - Content Intel's research picks and weekly read of your posts.
-- Your offer, your audience, and samples of how you talk (transcripts, voice notes, past posts).
+- Your offer, your audience, and what's in your head: your own transcripts, sales calls and WhatsApp voice notes.
 - Your recorded footage, once you have filmed an approved script.
 
 ## Outputs
 
 - One weekly plan: which videos to make, repeat or drop, each tied to your offer.
-- Scripts in your voice, each with 2 or 3 hook options (spoken line plus on-screen text), a tight body and one call to action.
+- Scripts in your own voice, saying the stuff you would actually say instead of made-up AI slop, each with 2 or 3 hook options (spoken line plus on-screen text), a tight body and one call to action.
 - One caption per finished video.
 - A preview of each post (cut, cover, caption and time) for your approval.
 

@@ -1,7 +1,5 @@
 # 01 Content Intel
 
-Stage: Possible.
-
 ## One job
 
 Tell you what is working in short-form content, with real numbers and a source link for every claim, so Content Studio knows what to make next.

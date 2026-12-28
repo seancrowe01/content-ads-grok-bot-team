@@ -1,7 +1,5 @@
 # 04 Ads
 
-Stage: Plausible.
-
 ## One job
 
 Turn your best organic posts into Meta ads that are saved paused for your approval, and tell you honestly how live ads are doing.

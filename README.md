@@ -2,13 +2,15 @@
 
 Five Grok Bot AI agents that run content and Meta ads for a service business, with one goal: more leads and more revenue. Every draft is checked before you see it, and nothing is posted or spent until you say yes.
 
-## The idea: Possible -> Plausible -> Probable
+## The idea: a team that takes what's in your head
 
-If you run a service business, more views from content are possible. The outcome you actually want is more revenue, and this team is built to move that from possible, to plausible, to probable.
+What you need is a team that can take what's in your head and put it in front of your ideal customer. And you don't need an agency in 2027.
 
-- **Possible** (Content Intel, Content Studio, Video Editor): finds what is working, writes the scripts and cuts the reels. More views are possible, and more revenue is still a guess.
-- **Plausible** (Ads): takes your best organic posts, turns them into ad angles, and builds Meta campaigns saved paused for your yes. The content that works now has a path into ads, so more revenue becomes plausible.
-- **Probable** (Chief of Staff, plus the quality gate): sends each job to the right AI agent, and nothing reaches you until it passes the slop check and scores 9/10 or more from a separate grader. Anything posted or spent waits for your yes. Run that loop every week and more revenue becomes probable.
+- **Content Intel** tracks what's already working and pulls the winners with real numbers. It can also research proven content in your niche so you can take inspiration.
+- **Content Studio** uses your own transcripts, sales calls and WhatsApp voice notes to script the videos in your own voice, saying the stuff you would actually say instead of made-up AI slop.
+- **Video Editor** takes your raw footage, cuts every dead pause and builds the reel. It pulls motion styles from other winning creators and makes it pop.
+- **Ads** researches competitors and keeps a close eye on what's working and what isn't. It can even walk you through screen by screen what button to press.
+- **Chief of Staff** routes each job to the right AI agent, and an independent AI checks every script for slop and grades it out of 10. If it doesn't hit 9 out of 10, it doesn't reach you. Nothing posts or spends without your yes.
 
 ## The five AI agents
 
@@ -28,7 +30,6 @@ If you run a service business, more views from content are possible. The outcome
               |  routing + stuck log  |   sends one daily stuck roundup
               +-----------+-----------+
                           |
-   POSSIBLE               |               PLAUSIBLE
    +--------------+  +----+---------+  +--------------+  +------------------+
    | Content      |->| Content     |->| Video        |  | Ads              |
    | Intel        |  | Studio      |  | Editor       |->| organic winners  |
@@ -36,7 +37,7 @@ If you run a service business, more views from content are possible. The outcome
    +--------------+  +-------------+  +--------------+  | ad drafts        |
                                                         +--------+---------+
                                                                  |
-   PROBABLE                                                      v
+                                                                 v
               +------------------------------------------------------+
               | Quality gate: slop check -> separate grader (9/10+)  |
               | -> stuck log if it misses twice -> your yes          |
@@ -71,7 +72,7 @@ If you run a service business, more views from content are possible. The outcome
 ## What's in this repo
 
 - `README.md`: this overview.
-- [ARCHITECTURE.md](ARCHITECTURE.md): the full Possible -> Plausible -> Probable map.
+- [ARCHITECTURE.md](ARCHITECTURE.md): how the five AI agents fit together, who does what, and where your yes sits.
 - `agents/`: five ready-to-paste AI agent blueprints.
 - [workflows/weekly-content-to-ads-loop.md](workflows/weekly-content-to-ads-loop.md): the weekly cadence from organic winners to paused Meta ad drafts.
 - `quality-gate/`: the grading rubric and the slop check script.
